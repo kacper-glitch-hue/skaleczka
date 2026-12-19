@@ -1,0 +1,14 @@
+name: Skalki
+version: ${project.version}
+main: pl.skalki.SkalkiPlugin
+api-version: '1.21'
+description: Skalki z End Crystali - HP, dropy w GUI, drop na ziemie lub do eq
+commands:
+  skalka:
+    description: Zarzadzanie skalkami
+    usage: /skalka
+    aliases: [skalki]
+permissions:
+  skalka.admin:
+    description: Dostep do komendy /skalka
+    default: op

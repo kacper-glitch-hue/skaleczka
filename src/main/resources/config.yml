@@ -1,0 +1,29 @@
+# ============ Skalki - ustawienia globalne ============
+# HP, dropy, tryb dropu i respawn ustawiasz komendami /skalka (zapisuje sie w rocks.yml)
+
+# Regeneracja skalki, gdy nikt jej nie bije
+regen:
+  enabled: true
+  # po ilu sekundach bez uderzenia skalka zaczyna sie leczyc
+  delay-seconds: 10
+  # ile % maksymalnego HP leczy na sekunde
+  percent-per-second: 5
+
+# Pokazuj podstawke (bedrock) pod krysztalem
+show-bottom: false
+
+# Minimalne obrazenia jednego uderzenia (uderzenia z 0 obrazen sa ignorowane)
+min-damage: 1.0
+
+# Pokazuj graczowi HP skalki na action barze po uderzeniu
+actionbar: true
+
+effects:
+  particles: true
+  sounds: true
+
+# Wiadomosci. Kolory przez &. Pusta ("") = wylaczona.
+# %type% = nazwa typu, %top% = gracz z najwieksza iloscia obrazen, %damage% = jego obrazenia
+messages:
+  destroyed: "&6Skalka &e%type% &6zniszczona! Najwiecej obrazen: &e%top% &7(%damage%)"
+  inventory-drop: "&aDropy ze skalki trafily prosto do Twojego ekwipunku."
